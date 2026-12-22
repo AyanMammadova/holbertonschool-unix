@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1797945267,,"wq"
+|2,0,1797949775,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +25,263 @@
 # Registers:
 
 # File marks:
-'0  2  3  ~/shell_basics/0-bring_me_home
-|4,48,2,3,1797945267,"~/shell_basics/0-bring_me_home"
+'0  2  9  ~/shell_basics/4-lists
+|4,48,2,9,1797949775,"~/shell_basics/4-lists"
+'1  2  14  ~/shell_basics/4-lists
+|4,49,2,14,1797949527,"~/shell_basics/4-lists"
+'2  1  0  ~/shell_basics/4-listing
+|4,50,1,0,1797949491,"~/shell_basics/4-listing"
+'3  1  0  ~/shell_basics/4-lists
+|4,51,1,0,1797949402,"~/shell_basics/4-lists"
+'4  1  0  ~/shell_basics/4-lists
+|4,52,1,0,1797949402,"~/shell_basics/4-lists"
+'5  1  0  ~/shell_basics/4-lists
+|4,53,1,0,1797949402,"~/shell_basics/4-lists"
+'6  1  0  ~/shell_basics/4-lists
+|4,54,1,0,1797949402,"~/shell_basics/4-lists"
+'7  2  3  ~/shell_basics/3-back
+|4,55,2,3,1797949193,"~/shell_basics/3-back"
+'8  2  4  ~/shell_basics/3-back
+|4,56,2,4,1797948016,"~/shell_basics/3-back"
+'9  2  5  ~/shell_basics/2-listmorefiles
+|4,57,2,5,1797947238,"~/shell_basics/2-listmorefiles"
 
 # Jumplist (newest first):
--'  2  3  ~/shell_basics/0-bring_me_home
-|4,39,2,3,1797945267,"~/shell_basics/0-bring_me_home"
--'  1  0  ~/shell_basics/0-bring_me_home
-|4,39,1,0,1797945220,"~/shell_basics/0-bring_me_home"
+-'  2  9  ~/shell_basics/4-lists
+|4,39,2,9,1797949775,"~/shell_basics/4-lists"
+-'  2  14  ~/shell_basics/4-lists
+|4,39,2,14,1797949527,"~/shell_basics/4-lists"
+-'  1  0  ~/shell_basics/4-lists
+|4,39,1,0,1797949498,"~/shell_basics/4-lists"
+-'  1  0  ~/shell_basics/4-lists
+|4,39,1,0,1797949498,"~/shell_basics/4-lists"
+-'  1  0  ~/shell_basics/4-listing
+|4,39,1,0,1797949491,"~/shell_basics/4-listing"
+-'  1  0  ~/shell_basics/4-listing
+|4,39,1,0,1797949491,"~/shell_basics/4-listing"
+-'  1  0  ~/shell_basics/4-listing
+|4,39,1,0,1797949491,"~/shell_basics/4-listing"
+-'  1  0  ~/shell_basics/4-listing
+|4,39,1,0,1797949491,"~/shell_basics/4-listing"
+-'  1  0  ~/shell_basics/4-lists
+|4,39,1,0,1797949402,"~/shell_basics/4-lists"
+-'  1  0  ~/shell_basics/4-lists
+|4,39,1,0,1797949402,"~/shell_basics/4-lists"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  3  ~/shell_basics/3-back
+|4,39,2,3,1797949193,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  2  4  ~/shell_basics/3-back
+|4,39,2,4,1797948016,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  1  0  ~/shell_basics/3-back
+|4,39,1,0,1797947995,"~/shell_basics/3-back"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
+-'  2  5  ~/shell_basics/2-listmorefiles
+|4,39,2,5,1797947238,"~/shell_basics/2-listmorefiles"
 
 # History of marks within files (newest to oldest):
+
+> ~/shell_basics/4-lists
+	*	1797949772	0
+	"	2	9
+	^	2	10
+	.	2	9
+	+	2	9
+
+> ~/shell_basics/4-listing
+	*	1797949490	0
+	"	1	0
+
+> ~/shell_basics/3-back
+	*	1797949192	0
+	"	2	3
+	^	2	4
+	.	2	0
+	+	2	0
+
+> ~/shell_basics/2-listmorefiles
+	*	1797947236	0
+	"	2	5
+	^	2	6
+	.	2	5
+	+	2	5
+
+> ~/shell_basics/1-listfiles
+	*	1797946750	0
+	"	2	5
+	^	2	6
+	.	2	6
+	+	1	11
+	+	2	6
 
 > ~/shell_basics/0-bring_me_home
 	*	1797945265	0
